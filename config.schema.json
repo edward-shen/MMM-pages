@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "description": "Module names or instance classes grouped by page"
+    },
+    "fixed": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Module names or classes shown on every page"
+    },
+    "hiddenPages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "description": "Named hidden pages and the modules shown on each"
+    },
+    "animationTime": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Page transition animation duration in milliseconds"
+    },
+    "rotationTime": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Deprecated rotation interval; use timings instead"
+    },
+    "timings": {
+      "type": "object",
+      "additionalProperties": { "type": "number", "minimum": 0 },
+      "description": "Rotation intervals in milliseconds by page name or index; default sets the fallback"
+    },
+    "rotationHomePage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Page index to return to after rotation"
+    },
+    "rotationHomePageHidden": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Delay before leaving a hidden page, in milliseconds"
+    },
+    "rotationDelay": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Delay before automatic page rotation resumes after manual navigation"
+    },
+    "homePage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Initial page index"
+    },
+    "useLockString": {
+      "type": "boolean",
+      "description": "Respect module lock strings when changing pages"
+    }
+  }
+}
