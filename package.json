@@ -28,7 +28,7 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "prepare": "simple-git-hooks || true",
-    "release": "commit-and-tag-version --commit-all --config ./changelog.config.cjs",
+    "release": "commit-and-tag-version --commit-all --config ./changelog.config.mjs",
     "test": "node --run lint && node --run test:unit",
     "test:unit": "node --test tests/unit/**/*.test.js"
   },
