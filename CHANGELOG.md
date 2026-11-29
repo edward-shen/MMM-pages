@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.6.0](https://github.com/edward-shen/MMM-pages/compare/v1.5.2...v1.6.0) (2026-11-29)
+
+### Added
+
+* **config:** add module config schema ([031ac32](https://github.com/edward-shen/MMM-pages/commit/031ac32ea6974000b3a91b914345179e1ca40e84))
+
+### Chores
+
+* convert changelog config to mjs ([61aca24](https://github.com/edward-shen/MMM-pages/commit/61aca24564697c0bb2745674c9a0cae98087dc38))
+* simplify eslint config and apply new rules ([e6c991c](https://github.com/edward-shen/MMM-pages/commit/e6c991c0e89f336adf78e8b1153985c0eb4ce5f2))
+* update devDependencies ([fe3a356](https://github.com/edward-shen/MMM-pages/commit/fe3a356bf159b1c61ff10a5adc66c6bd0f5eaed0))
+
 ## [1.5.2](https://github.com/edward-shen/MMM-pages/compare/v1.5.1...v1.5.2) (2026-10-03)
 
 ### Fixed
