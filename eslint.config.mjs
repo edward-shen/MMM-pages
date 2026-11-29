@@ -7,20 +7,20 @@ import stylistic from '@stylistic/eslint-plugin';
 
 export default defineConfig([
   {
-    files: ['**/*.js'],
-    ignores: ['tests/**/*.test.js', 'example_configs/**/*.js'],
+    files: ['**/*.js', '**/*.mjs'],
     languageOptions: {
       ecmaVersion: 'latest',
+      sourceType: 'module',
       globals: {
         ...globals.browser,
+        ...globals.node,
         Log: 'readonly',
         MM: 'readonly',
         Module: 'readonly',
         module: 'readonly',
       },
     },
-    plugins: { js, jsdoc },
-    extends: ['js/recommended', jsdoc.configs['flat/recommended'], stylistic.configs.recommended],
+    extends: [js.configs.recommended, jsdoc.configs['flat/recommended'], stylistic.configs.recommended],
     rules: {
       '@stylistic/brace-style': ['error', '1tbs', { allowSingleLine: true }],
       '@stylistic/comma-dangle': ['error', 'only-multiline'],
@@ -33,29 +33,6 @@ export default defineConfig([
           ClassDeclaration: false
         }
       }],
-      'jsdoc/require-param-description': 'warn',
-      'jsdoc/require-returns-description': 'warn',
-      'no-negated-condition': 'error'
-    }
-  },
-  {
-    files: ['tests/**/*.test.js'],
-    languageOptions: {
-      ecmaVersion: 'latest',
-      globals: {
-        ...globals.node,
-        Log: 'readonly',
-        MM: 'readonly',
-        Module: 'readonly',
-      },
-    },
-    plugins: { js },
-    extends: ['js/recommended', stylistic.configs.recommended],
-    rules: {
-      '@stylistic/brace-style': ['error', '1tbs', { allowSingleLine: true }],
-      '@stylistic/comma-dangle': ['error', 'only-multiline'],
-      '@stylistic/max-statements-per-line': ['error', { max: 2 }],
-      '@stylistic/semi': ['error', 'always'],
       'no-negated-condition': 'error'
     }
   },
