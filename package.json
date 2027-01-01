@@ -48,7 +48,7 @@
     "eslint": "^10.16.0",
     "eslint-plugin-jsdoc": "^65.6.1",
     "globals": "^17.14.0",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.1",
     "simple-git-hooks": "^2.14.0"
   },
   "allowScripts": {
